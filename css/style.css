@@ -81,15 +81,6 @@ a:hover { color: var(--accent-hover); }
 
 /* ---------- Home ---------- */
 .home-inner { max-width: 640px; text-align: center; }
-.home .kicker {
-  margin: 0 0 10px;
-  font-family: "Space Grotesk", sans-serif;
-  font-weight: 500;
-  font-size: 13px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  color: var(--accent);
-}
 .home h1 {
   font-family: "Space Grotesk", sans-serif;
   font-weight: 700;
