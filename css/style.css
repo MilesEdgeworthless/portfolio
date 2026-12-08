@@ -213,7 +213,7 @@ a:hover { color: var(--accent-hover); }
 
 /* ---------- About ---------- */
 .about { overflow-y: auto; }
-.about-inner { max-width: 680px; margin: auto; font-size: 16px; line-height: 1.8; }
+.about-inner { max-width: 820px; margin: auto; font-size: 15px; line-height: 1.7; }
 .about h2 {
   font-family: "Space Grotesk", sans-serif;
   font-weight: 700;
@@ -232,7 +232,7 @@ a:hover { color: var(--accent-hover); }
   border-radius: 2px;
   background: var(--accent);
 }
-.about p { margin: 0 0 16px; }
+.about p { margin: 0 0 14px; }
 
 /* ---------- Narrow screens ---------- */
 @media (max-width: 900px) {
